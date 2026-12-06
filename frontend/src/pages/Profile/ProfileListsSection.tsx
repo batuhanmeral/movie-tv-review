@@ -30,7 +30,7 @@ export function ProfileListsSection({ username }: { username: string }) {
 
   return (
     <section className="mt-8">
-      <h2 className="mb-3 font-display text-lg font-bold text-ink">Listeler</h2>
+      <h2 className="mb-3 font-display text-lg font-bold text-ink">{t('profile.lists')}</h2>
 
       {/* CUSTOM listeler — kartlar (en fazla 3) */}
       {custom.length > 0 && (
@@ -59,7 +59,7 @@ export function ProfileListsSection({ username }: { username: string }) {
                     })
                   ) : (
                     <div className="col-span-4 grid place-items-center bg-surface-muted text-xs text-ink-muted">
-                      Boş liste
+                      {t('list.empty')}
                     </div>
                   )}
                 </div>
@@ -71,9 +71,9 @@ export function ProfileListsSection({ username }: { username: string }) {
                   </h3>
                 </div>
                 <div className="mt-1 flex gap-3 text-xs text-ink-muted">
-                  <span>{list.itemCount} içerik</span>
+                  <span>{t('list.items', { count: list.itemCount })}</span>
                   <span>·</span>
-                  <span>{list.likeCount} beğeni</span>
+                  <span>{t('list.likes', { count: list.likeCount })}</span>
                 </div>
               </Link>
             ))}

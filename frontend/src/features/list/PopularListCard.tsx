@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom';
+import { useTranslation } from 'react-i18next';
 import { poster } from '@/lib/tmdb';
 import type { PopularList } from '@/api/lists.api';
 
@@ -13,6 +14,7 @@ interface Props {
 // Ana sayfada ve liste sayfasında kullanıcıların popüler listelerini gösterir
 // Poster önizlemeleri, liste başlığı, kullanıcı bilgileri ve istatistikleri içerir
 export function PopularListCard({ list, to }: Props) {
+  const { t } = useTranslation();
   // Liste sahibinin adının ilk harfini avatar olarak kullan
   const initial = (list.user.displayName || list.user.username).charAt(0).toUpperCase();
   // İlk 2 posteri önizleme olarak göster
@@ -39,7 +41,7 @@ export function PopularListCard({ list, to }: Props) {
         ) : (
           // Liste boşsa yer tutucu göster
           <div className="col-span-2 grid place-items-center bg-gradient-to-br from-surface-muted to-surface-raised text-xs text-ink-muted">
-            Boş liste
+            {t('list.empty')}
           </div>
         )}
         {/* Alt gradient kaplama */}

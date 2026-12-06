@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom';
+import { useTranslation } from 'react-i18next';
 import { RatingStars } from './RatingStars';
 import { poster } from '@/lib/tmdb';
 import type { ContentItem } from '@/types/content';
@@ -13,6 +14,7 @@ interface Props {
 // Poster görseli, başlık, yıl ve puan bilgilerini gösterir
 // Tıklandığında içerik detay sayfasına yönlendirir
 export function ContentCard({ item, showType = false }: Props) {
+  const { t } = useTranslation();
   const posterUrl = poster(item.posterPath, 'w342');
   // Yayın tarihinden yıl bilgisini çıkar
   const year = item.releaseDate ? new Date(item.releaseDate).getFullYear() : null;
@@ -43,7 +45,7 @@ export function ContentCard({ item, showType = false }: Props) {
       {/* Film/Dizi türü etiketi (opsiyonel) — poster koyu olduğu için sabit renkler */}
       {showType && (
         <span className="absolute left-2 top-2 rounded-full bg-black/70 px-2 py-0.5 text-[10px] font-bold uppercase tracking-wider text-white/80 backdrop-blur">
-          {item.type === 'movie' ? 'Film' : 'Dizi'}
+          {item.type === 'movie' ? t('content.movie') : t('content.tv')}
         </span>
       )}
 

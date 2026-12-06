@@ -73,8 +73,8 @@ export function ContentListActions({ tmdbId, type }: Props) {
         type="button"
         onClick={() => toggle.mutate(favorites)}
         disabled={toggle.isPending}
-        aria-label={active ? 'Favorilerden çıkar' : 'Favorilere ekle'}
-        title={active ? 'Favorilerden çıkar' : 'Favorilere ekle'}
+        aria-label={active ? t('content.actions.removeFavorite') : t('content.actions.addFavorite')}
+        title={active ? t('content.actions.removeFavorite') : t('content.actions.addFavorite')}
         className={`btn-outline px-3 text-lg leading-none disabled:opacity-50 ${
           active ? 'border-rating-low text-rating-low hover:text-rating-low' : ''
         }`}
@@ -86,17 +86,17 @@ export function ContentListActions({ tmdbId, type }: Props) {
 
   return (
     <>
-      {quickButton(watched, 'İzledim', '＋ İzledim')}
-      {quickButton(watchlist, 'İzleme Listemde', '＋ İzleyeceğim')}
+      {quickButton(watched, t('content.actions.watchedActive'), t('content.actions.watched'))}
+      {quickButton(watchlist, t('content.actions.watchlistActive'), t('content.actions.watchlist'))}
       {favoriteButton()}
 
       {/* Tüm listeler için açılır menü */}
       <Dropdown
         align="left"
         placement="top"
-        triggerLabel="Listeye ekle"
+        triggerLabel={t('content.actions.addToList')}
         triggerClassName="btn-outline"
-        trigger={<span>＋ Listeye Ekle ▾</span>}
+        trigger={<span>＋ {t('content.actions.addToList')} ▾</span>}
       >
         {() => (
           <div className="min-w-[15rem]">
@@ -116,7 +116,7 @@ export function ContentListActions({ tmdbId, type }: Props) {
             ))}
             <div className="my-1 border-t border-white/10" />
             <DropdownItem onClick={() => setCreateOpen(true)}>
-              <span className="text-accent">＋ Yeni liste oluştur</span>
+              <span className="text-accent">{t('content.actions.newList')}</span>
             </DropdownItem>
           </div>
         )}

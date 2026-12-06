@@ -1,6 +1,7 @@
 import i18n from 'i18next';
 import HttpBackend from 'i18next-http-backend';
 import { initReactI18next } from 'react-i18next';
+import { syncDocumentLanguage } from './documentLanguage';
 
 // Varsayılan dili çevre değişkeninden al, yoksa Türkçe kullan
 const defaultLang = (import.meta.env.VITE_DEFAULT_LANGUAGE as string | undefined) ?? 'tr';
@@ -21,5 +22,8 @@ void i18n
       loadPath: '/locales/{{lng}}/translation.json',
     },
   });
+
+// <html lang> dil değişince güncellenir (büyük harf dönüşümleri için gerekli)
+syncDocumentLanguage(i18n, document.documentElement);
 
 export default i18n;

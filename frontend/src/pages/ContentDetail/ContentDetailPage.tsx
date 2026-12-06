@@ -99,7 +99,7 @@ export default function ContentDetailPage({ type }: ContentDetailPageProps) {
             {/* Meta bilgiler: süre, puan, oy sayısı, topluluk puanı */}
             <div className="mt-4 flex flex-wrap items-center gap-x-5 gap-y-2 text-sm text-ink-muted">
               {data.runtime && (
-                <span className="rounded-full bg-surface-raised px-2.5 py-0.5 text-xs font-semibold text-ink">{data.runtime} dk</span>
+                <span className="rounded-full bg-surface-raised px-2.5 py-0.5 text-xs font-semibold text-ink">{t('content.runtime', { minutes: data.runtime })}</span>
               )}
               <RatingStars value={fiveStar} showValue />
               <span>{data.voteCount.toLocaleString()} {t('content.tmdbVotes')}</span>

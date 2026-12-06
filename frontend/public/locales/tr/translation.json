@@ -145,6 +145,17 @@
       "rent": "Kirala",
       "buy": "Satın al",
       "source": "İzleme verisi JustWatch aracılığıyla TMDB'den alınmıştır."
+    },
+    "runtime": "{{minutes}} dk",
+    "actions": {
+      "watched": "＋ İzledim",
+      "watchedActive": "İzledim",
+      "watchlist": "＋ İzleyeceğim",
+      "watchlistActive": "İzleme Listemde",
+      "addFavorite": "Favorilere ekle",
+      "removeFavorite": "Favorilerden çıkar",
+      "addToList": "Listeye ekle",
+      "newList": "＋ Yeni liste oluştur"
     }
   },
   "profile": {
@@ -164,7 +175,8 @@
     "listLoading": "Yükleniyor…",
     "listError": "Liste yüklenemedi.",
     "noFollowers": "Henüz takipçi yok.",
-    "noFollowing": "Henüz kimseyi takip etmiyor."
+    "noFollowing": "Henüz kimseyi takip etmiyor.",
+    "lists": "Listeler"
   },
   "person": {
     "notFound": "Oyuncu bulunamadı.",
@@ -305,7 +317,8 @@
       "send": "Gönder",
       "loginPrompt": "Yorum yazmak için giriş yap.",
       "delete": "Sil"
-    }
+    },
+    "containsSpoiler": "⚠ Spoiler içeriyor"
   },
   "feed": {
     "title": "Akış",
@@ -388,7 +401,9 @@
     },
     "public": "Herkese Açık",
     "private": "Özel",
-    "items": "{{count}} içerik"
+    "items": "{{count}} içerik",
+    "likes": "{{count}} beğeni",
+    "empty": "Boş liste"
   },
   "lists": {
     "title": "Listeler",

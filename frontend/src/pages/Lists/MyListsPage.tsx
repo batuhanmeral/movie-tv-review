@@ -62,9 +62,9 @@ export default function MyListsPage() {
                   <p className="mt-1 line-clamp-2 text-sm text-ink-muted">{list.description}</p>
                 )}
                 <div className="mt-4 flex gap-3 text-xs text-ink-muted">
-                  <span>{list.itemCount} içerik</span>
+                  <span>{t('list.items', { count: list.itemCount })}</span>
                   <span>·</span>
-                  <span>{list.likeCount} beğeni</span>
+                  <span>{t('list.likes', { count: list.likeCount })}</span>
                 </div>
               </Link>
 

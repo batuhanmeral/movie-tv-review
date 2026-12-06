@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom';
+import { useTranslation } from 'react-i18next';
 import { RatingStars } from '@/components/content/RatingStars';
 import { poster } from '@/lib/tmdb';
 import type { PopularReview } from '@/api/reviews.api';
@@ -8,6 +9,7 @@ interface Props {
 }
 
 export function PopularReviewCard({ review }: Props) {
+  const { t } = useTranslation();
   const posterUrl = poster(review.content.posterPath, 'w185');
   const initial = (review.user.displayName || review.user.username).charAt(0).toUpperCase();
   const detailHref = `/${review.content.type === 'MOVIE' ? 'movie' : 'tv'}/${review.content.tmdbId}`;
@@ -47,7 +49,7 @@ export function PopularReviewCard({ review }: Props) {
         </header>
         {review.body && (
           <p className="mt-2 text-xs leading-relaxed text-ink/90 line-clamp-3">
-            {review.containsSpoiler ? '⚠ Spoiler içeriyor' : review.body}
+            {review.containsSpoiler ? t('reviews.containsSpoiler') : review.body}
           </p>
         )}
         <footer className="mt-2 flex items-center gap-3 text-xs text-ink-muted">

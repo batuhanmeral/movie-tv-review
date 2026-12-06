@@ -145,6 +145,17 @@
       "rent": "Rent",
       "buy": "Buy",
       "source": "Watch data provided by TMDB via JustWatch."
+    },
+    "runtime": "{{minutes}} min",
+    "actions": {
+      "watched": "＋ Watched",
+      "watchedActive": "Watched",
+      "watchlist": "＋ Watchlist",
+      "watchlistActive": "In Watchlist",
+      "addFavorite": "Add to favorites",
+      "removeFavorite": "Remove from favorites",
+      "addToList": "Add to list",
+      "newList": "＋ Create new list"
     }
   },
   "profile": {
@@ -164,7 +175,8 @@
     "listLoading": "Loading…",
     "listError": "Could not load the list.",
     "noFollowers": "No followers yet.",
-    "noFollowing": "Not following anyone yet."
+    "noFollowing": "Not following anyone yet.",
+    "lists": "Lists"
   },
   "person": {
     "notFound": "Actor not found.",
@@ -305,7 +317,8 @@
       "send": "Send",
       "loginPrompt": "Sign in to comment.",
       "delete": "Delete"
-    }
+    },
+    "containsSpoiler": "⚠ Contains spoilers"
   },
   "feed": {
     "title": "Feed",
@@ -388,7 +401,11 @@
     },
     "public": "Public",
     "private": "Private",
-    "items": "{{count}} items"
+    "items_one": "{{count}} item",
+    "likes_one": "{{count}} like",
+    "likes_other": "{{count}} likes",
+    "empty": "Empty list",
+    "items_other": "{{count}} items"
   },
   "lists": {
     "title": "Lists",
