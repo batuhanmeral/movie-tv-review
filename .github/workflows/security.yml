@@ -1,5 +1,5 @@
-# Tarayıcılar, action yerine digest'e sabitlenmiş resmi imajlarla çalışır. Dependabot
-# env'deki imaj satırlarını güncelleyemez; tag ve digest birlikte elle değiştirilir
+# Tarayıcılar, action yerine digest'e sabitlenmiş resmi imajlarla çalışır. Env'deki
+# imaj satırlarında tag ve digest birlikte elle değiştirilir
 # (docker buildx imagetools inspect <imaj>:<tag>, en üstteki Digest).
 name: Security
 

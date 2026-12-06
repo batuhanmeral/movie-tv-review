@@ -97,8 +97,8 @@ pnpm --filter ./backend typecheck    # TypeScript
 
 GitHub Actions run lint, typecheck, tests and build on every PR, plus security
 scans (Semgrep, zizmor, gitleaks, Trivy, ZAP, OpenSSF Scorecard). Pushing a `v*`
-tag builds signed container images and publishes them to GHCR. Dependabot keeps
-dependencies up to date.
+tag builds signed container images and publishes them to GHCR. Dependencies,
+base images and actions are pinned and updated by hand.
 
 ```bash
 docker build -f backend/Dockerfile  -t movie-tv-review-backend .   # port 4000
