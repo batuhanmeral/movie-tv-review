@@ -47,7 +47,7 @@ RUN /repo/backend/node_modules/.bin/prisma generate --schema prisma/schema.prism
  && mkdir -p uploads/avatars
 
 # ---------------------------------------------------------------------------
-FROM gcr.io/distroless/nodejs24-debian13:nonroot@sha256:6abfcb367ebc291572c774c1592a986be2ab26a2486f73093401327495a5962a AS runtime
+FROM gcr.io/distroless/nodejs24-debian13:nonroot@sha256:205ca5a5517c7c6177471aa27774daa918e87e291796688877eded3b01e3f8b6 AS runtime
 
 LABEL org.opencontainers.image.title="movie-tv-review-backend" \
       org.opencontainers.image.description="Cinephiles REST API (Express + Prisma)" \
