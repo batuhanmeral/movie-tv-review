@@ -1,8 +1,8 @@
 # Backend (Express + Prisma) imajı.
 # Build context repo köküdür:  docker build -f backend/Dockerfile .
 #
-# Taban imajlar FROM satırında digest ile sabitlenir (Dependabot ARG'leri
-# güncelleyemez); güncellemeleri Dependabot (docker) açar.
+# Taban imajlar FROM satırında digest ile sabitlenir ve elle güncellenir
+# (docker buildx imagetools inspect <imaj>:<tag>, en üstteki Digest).
 # Builder (Debian 13 trixie) ile runtime (distroless Debian 13) aynı glibc/OpenSSL 3
 # tabanını paylaşır: native modüller (bcrypt) ve Prisma query engine uyumlu kalır.
 

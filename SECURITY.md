@@ -52,7 +52,7 @@ In scope:
 Out of scope:
 
 - Vulnerabilities in third-party dependencies that are already publicly
-  known (these are tracked by Dependabot and our CI scanners; a report is
+  known (these are tracked by our CI scanners; a report is
   still welcome if this project is exploitable in a way the upstream
   advisory does not cover).
 - The TMDB API and other third-party services.
