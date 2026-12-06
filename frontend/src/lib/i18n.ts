@@ -23,7 +23,10 @@ void i18n
     },
   });
 
-// <html lang> dil değişince güncellenir (büyük harf dönüşümleri için gerekli)
-syncDocumentLanguage(i18n, document.documentElement);
+// <html lang> dil değişince güncellenir (büyük harf dönüşümleri için gerekli).
+// DOM olmayan ortamlarda (node testleri) atlanır.
+if (typeof document !== 'undefined') {
+  syncDocumentLanguage(i18n, document.documentElement);
+}
 
 export default i18n;
